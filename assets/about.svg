@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" fill="none">
+  <defs>
+    <clipPath id="card"><rect width="1200" height="430" rx="24"/></clipPath>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#D4FF3F" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#D4FF3F" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans{font-family:'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+      .mono{font-family:'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',monospace}
+      @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes draw{from{stroke-dashoffset:1088}to{stroke-dashoffset:0}}
+      .a{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+      .d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}
+      .d4{animation-delay:.45s}.d5{animation-delay:.55s}.d6{animation-delay:.65s}.d7{animation-delay:.75s}
+      .line{stroke-dasharray:1088;animation:draw 1.4s cubic-bezier(.6,0,.2,1) both}
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="430" fill="#0B0B0C"/>
+    <circle cx="200" cy="420" r="320" fill="url(#glow)"/>
+
+    <g class="mono a" font-size="13" letter-spacing="3">
+      <text x="56" y="52" fill="#D4FF3F">01 — ABOUT</text>
+      <text x="1144" y="52" text-anchor="end" fill="#6B6B75">WHO I AM</text>
+    </g>
+    <line x1="56" y1="78" x2="1144" y2="78" stroke="#FFFFFF" stroke-opacity="0.09" class="line"/>
+
+    <!-- statement -->
+    <g class="sans" font-size="42" font-weight="700" letter-spacing="-1.4" fill="#FAFAFA">
+      <text x="54" y="160" class="a d1">I build fast, thoughtful</text>
+      <text x="54" y="212" class="a d2">software<tspan fill="#5E5E68"> — and sweat</tspan></text>
+      <text x="54" y="264" class="a d3"><tspan fill="#5E5E68">the details </tspan>nobody asks for.</text>
+    </g>
+    <text x="56" y="376" class="mono a d4" font-size="13" letter-spacing="2" fill="#8A8A93"><tspan fill="#D4FF3F">→ </tspan>OPEN TO COLLABS &amp; INTERESTING PROBLEMS</text>
+
+    <line x1="680" y1="116" x2="680" y2="384" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+    <!-- facts -->
+    <g class="a d4">
+      <text x="728" y="132" class="mono" font-size="12" letter-spacing="2.5" fill="#6B6B75">NOW</text>
+      <text x="728" y="160" class="sans" font-size="20" fill="#FAFAFA">Building full-stack web products</text>
+    </g>
+    <line x1="728" y1="183" x2="1144" y2="183" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <g class="a d5">
+      <text x="728" y="208" class="mono" font-size="12" letter-spacing="2.5" fill="#6B6B75">LEARNING</text>
+      <text x="728" y="236" class="sans" font-size="20" fill="#FAFAFA">System design &amp; cloud infra</text>
+    </g>
+    <line x1="728" y1="259" x2="1144" y2="259" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <g class="a d6">
+      <text x="728" y="284" class="mono" font-size="12" letter-spacing="2.5" fill="#6B6B75">ASK ME ABOUT</text>
+      <text x="728" y="312" class="sans" font-size="20" fill="#FAFAFA">JavaScript, React, Node, UI craft</text>
+    </g>
+    <line x1="728" y1="335" x2="1144" y2="335" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <g class="a d7">
+      <text x="728" y="360" class="mono" font-size="12" letter-spacing="2.5" fill="#6B6B75">OFF-SCREEN</text>
+      <text x="728" y="388" class="sans" font-size="20" fill="#FAFAFA">Music, long walks, too much chai</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="429" rx="23.5" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>

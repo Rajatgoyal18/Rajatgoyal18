@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" fill="none">
+  <defs>
+    <style>
+      .mono{font-family:'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',monospace}
+      @keyframes draw{from{stroke-dashoffset:1088}to{stroke-dashoffset:0}}
+      .line{stroke-dasharray:1088;animation:draw 1.4s cubic-bezier(.6,0,.2,1) both}
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="95" rx="23.5" fill="#0B0B0C" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <g class="mono" font-size="13" letter-spacing="3">
+    <text x="56" y="44" fill="#D4FF3F">03 — NUMBERS</text>
+    <text x="1144" y="44" text-anchor="end" fill="#6B6B75">LIVE FROM GITHUB</text>
+  </g>
+  <line x1="56" y1="66" x2="1144" y2="66" stroke="#FFFFFF" stroke-opacity="0.09" class="line"/>
+</svg>

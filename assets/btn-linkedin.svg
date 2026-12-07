@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="72" viewBox="0 0 280 72" fill="none">
+  <defs><style>.mono{font-family:'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',monospace}</style></defs>
+  <rect x="0.5" y="0.5" width="279" height="71" rx="35.5" fill="#0B0B0C" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="32" y="41" class="mono" font-size="14" letter-spacing="3" fill="#FAFAFA">LINKEDIN</text>
+  <circle cx="240" cy="36" r="20" fill="#D4FF3F"/>
+  <g stroke="#0B0B0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M234 42 L246 30"/><path d="M236 30 H246 V40"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <clipPath id="card"><rect width="1200" height="300" rx="24"/></clipPath>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#D4FF3F" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#D4FF3F" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans{font-family:'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+      .mono{font-family:'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',monospace}
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="#0B0B0C"/>
+    <circle cx="600" cy="140" r="420" fill="url(#glow)"/>
+
+    <!-- marquee -->
+    <g class="sans" font-size="124" font-weight="800" letter-spacing="-4">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1380 0" dur="20s" repeatCount="indefinite"/>
+      <text x="0" y="168" textLength="1290" lengthAdjust="spacing"><tspan fill="#FAFAFA">Let’s build</tspan><tspan fill="none" stroke="#D4FF3F" stroke-width="1.5"> something.</tspan></text>
+      <text x="1380" y="168" textLength="1290" lengthAdjust="spacing"><tspan fill="#FAFAFA">Let’s build</tspan><tspan fill="none" stroke="#D4FF3F" stroke-width="1.5"> something.</tspan></text>
+      <text x="2760" y="168" textLength="1290" lengthAdjust="spacing"><tspan fill="#FAFAFA">Let’s build</tspan><tspan fill="none" stroke="#D4FF3F" stroke-width="1.5"> something.</tspan></text>
+    </g>
+
+    <line x1="56" y1="226" x2="1144" y2="226" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <g class="mono" font-size="13" letter-spacing="2.5">
+      <text x="56" y="262" fill="#D4FF3F">RAJAT-GOYAL.VERCEL.APP ↗</text>
+      <text x="1144" y="262" text-anchor="end" fill="#6B6B75">© 2026 RAJAT GOYAL — DESIGNED &amp; BUILT WITH CARE</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="23.5" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>
