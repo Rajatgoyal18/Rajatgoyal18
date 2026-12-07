@@ -20,20 +20,15 @@
 
 <img src="./assets/label-numbers.svg" width="100%" alt="03 — Numbers" />
 
-<p align="center">
-  <img width="49.4%" src="https://github-readme-stats.vercel.app/api?username=Rajatgoyal18&show_icons=true&include_all_commits=true&count_private=true&hide_title=false&custom_title=Overview&bg_color=0B0B0C&title_color=D4FF3F&text_color=C9C9CF&icon_color=D4FF3F&border_color=1C1C20&border_radius=20&ring_color=D4FF3F" alt="GitHub stats" />
-  <img width="49.4%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajatgoyal18&layout=compact&langs_count=8&custom_title=Languages&bg_color=0B0B0C&title_color=D4FF3F&text_color=C9C9CF&border_color=1C1C20&border_radius=20" alt="Top languages" />
-</p>
+<br/><br/>
 
-<p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=Rajatgoyal18&background=0B0B0C&border=1C1C20&stroke=1C1C20&ring=D4FF3F&fire=D4FF3F&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=D4FF3F&sideLabels=8A8A93&dates=6B6B75&border_radius=20&card_width=1200" alt="Contribution streak" />
-</p>
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats — contributions, streaks and top languages" />
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rajatgoyal18&bg_color=0B0B0C&color=8A8A93&title_color=D4FF3F&line=D4FF3F&point=FAFAFA&area=true&area_color=D4FF3F&hide_border=false&radius=20&custom_title=Contribution%20activity" alt="Contribution graph" />
-</p>
+<br/><br/>
 
-<br/>
+<img src="./assets/activity.svg" width="100%" alt="Contribution activity over the last 12 months" />
+
+<br/><br/>
 
 <img src="./assets/label-connect.svg" width="100%" alt="04 — Connect" />
 
